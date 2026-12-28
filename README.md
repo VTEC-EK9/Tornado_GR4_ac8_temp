@@ -3,12 +3,12 @@ Testing Tornado GR4 before nexus upload
 
 ## Current test release
 
-[Tornado GR.4 Add-On 1.0.17](https://github.com/VTEC-EK9/Tornado_GR4_ac8_temp/releases/tag/v1.0.17) for ACE COMBAT 8: WINGS OF THEVE on Windows.
+[Tornado GR.4 Add-On 1.0.18](https://github.com/VTEC-EK9/Tornado_GR4_ac8_temp/releases/tag/v1.0.18) for ACE COMBAT 8: WINGS OF THEVE on Windows.
 
 ## Installation
 
 1. Open ACE8 Mod Launcher 2.1.3 and choose **Set up modding** if this is your first mod. The launcher installs UE4SS and War’s Mod Loader 1.3.1. [ACE8 Mod Launcher](https://www.nexusmods.com/acecombat8wingsoftheve/mods/64)
-2. Download the [Tornado GR.4 1.0.17 ZIP](https://github.com/VTEC-EK9/Tornado_GR4_ac8_temp/releases/download/v1.0.17/Tornado-GR4-Add-On-1.0.17.zip). In the launcher, choose **Mods → Add a mod…** and select the ZIP.
+2. Download the [Tornado GR.4 1.0.18 ZIP](https://github.com/VTEC-EK9/Tornado_GR4_ac8_temp/releases/download/v1.0.18/Tornado-GR4-Add-On-1.0.18.zip). In the launcher, choose **Mods → Add a mod…** and select the ZIP.
 3. Check that `TornadoGR4_addon`, `TornadoGR4-us4ss`, and `SkinSlotText` are on. Choose **Play Modded** for offline single-player.
 
 If updating from a previous release, close the game and remove the older Tornado entries in the launcher before adding this ZIP. One import installs the complete aircraft.
@@ -21,10 +21,14 @@ SkinSlotText is by NotalieNNA. [ACE8 Skin Studio by NotalieNNA](https://www.nexu
 SHA-256
 
 ```text
-6e71d29c9fed46372ee6443d45e00a94fad4836f8df533277bb10345206dae5f
+d874b6ad1ddcba18c657c1c524f08825b80b76e723412e2520695c2e5a2a5fc4
 ```
 
 ## Changelog
+
+### 1.0.18
+
+- Switched the Tornado GR.4 to the Typhoon's cannon with 800 rounds. The GR.4's aiming and gun position are unchanged.
 
 ### 1.0.17
 
